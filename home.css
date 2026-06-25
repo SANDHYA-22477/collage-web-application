@@ -1,0 +1,77 @@
+
+
+
+/* nav bar font size */
+.navbar-nav .nav-link {
+    font-size: 25px; /* Adjust the font size as needed */
+}
+
+
+/* college name */
+.college-name {
+    font-size: 25px; /* Adjust font size as needed */
+    margin-left: 10px; /* Add space between logo and company name */
+    color:white; /* Color of the company name */
+    font-weight: bold; /* Make the company name bold */
+}
+
+.social-icons {
+    margin-bottom: 20px;
+}
+
+.social-icons a {
+    display: inline-block;
+    margin: 0 5px;
+}
+
+.social-icons img {
+    width: 10px; /* Adjust the size of social media icons */
+    height: 10px;
+}
+
+ 
+  
+
+
+  
+/* Course cards */
+.card {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    box-shadow: 0 20px 20px 0 rgba(0, 0, 0, 0.2);
+}
+
+.card-img-top {
+    height: 200px; /* Set a fixed height for the card images */
+    width: auto; /* Let the width adjust automatically */
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-title {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.card-text {
+    font-size: 16px;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+ 
